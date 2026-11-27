@@ -1,0 +1,44 @@
+name: Grimdark C++ Engine
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  process-order:
+    if: startsWith(github.event.issue.title, 'ORDER:')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile C++ Engine
+        run: g++ -O2 -std=c++17 engine.cpp -o engine
+
+      - name: Run Tactical Turn
+        env:
+          PLAYER_NAME: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: ./engine
+
+      - name: Commit updated world state
+        run: |
+          git config user.name "Auspex Cogitator"
+          git config user.email "bot@://github.com"
+          git add world.json
+          git commit -m "Turn processed for ${{ github.event.issue.user.login }}"
+          git push
+
+      - name: Close order issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            })
