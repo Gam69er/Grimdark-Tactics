@@ -1,0 +1,91 @@
+{
+  "turn": 1,
+  "map": {
+    "gridSize": 8,
+    "tiles": [
+      { "x": 0, "z": 0, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 1, "z": 0, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 2, "z": 0, "terrain": "gothic_ruin", "height": 1.6, "cover": 2 },
+      { "x": 3, "z": 0, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 4, "z": 0, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 5, "z": 0, "terrain": "gothic_ruin", "height": 1.4, "cover": 2 },
+      { "x": 6, "z": 0, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 7, "z": 0, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+
+      { "x": 0, "z": 1, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 1, "z": 1, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 2, "z": 1, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 3, "z": 1, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 4, "z": 1, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 5, "z": 1, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 6, "z": 1, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 7, "z": 1, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+
+      { "x": 0, "z": 2, "terrain": "gothic_ruin", "height": 1.8, "cover": 2 },
+      { "x": 1, "z": 2, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 2, "z": 2, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 3, "z": 2, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 4, "z": 2, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 5, "z": 2, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 6, "z": 2, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 7, "z": 2, "terrain": "gothic_ruin", "height": 1.8, "cover": 2 },
+
+      { "x": 0, "z": 3, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 1, "z": 3, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 2, "z": 3, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 3, "z": 3, "terrain": "relic_altar", "height": 0.5, "cover": 1 },
+      { "x": 4, "z": 3, "terrain": "relic_altar", "height": 0.5, "cover": 1 },
+      { "x": 5, "z": 3, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 6, "z": 3, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 7, "z": 3, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+
+      { "x": 0, "z": 4, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 1, "z": 4, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 2, "z": 4, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 3, "z": 4, "terrain": "relic_altar", "height": 0.5, "cover": 1 },
+      { "x": 4, "z": 4, "terrain": "relic_altar", "height": 0.5, "cover": 1 },
+      { "x": 5, "z": 4, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 6, "z": 4, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 7, "z": 4, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+
+      { "x": 0, "z": 5, "terrain": "gothic_ruin", "height": 2.0, "cover": 2 },
+      { "x": 1, "z": 5, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 2, "z": 5, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 3, "z": 5, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 4, "z": 5, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 5, "z": 5, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 6, "z": 5, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 7, "z": 5, "terrain": "gothic_ruin", "height": 2.0, "cover": 2 },
+
+      { "x": 0, "z": 6, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 1, "z": 6, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 2, "z": 6, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 3, "z": 6, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 4, "z": 6, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 5, "z": 6, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 6, "z": 6, "terrain": "trench", "height": 0.08, "cover": 1 },
+      { "x": 7, "z": 6, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+
+      { "x": 0, "z": 7, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 1, "z": 7, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 2, "z": 7, "terrain": "gothic_ruin", "height": 1.5, "cover": 2 },
+      { "x": 3, "z": 7, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 4, "z": 7, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 5, "z": 7, "terrain": "gothic_ruin", "height": 1.5, "cover": 2 },
+      { "x": 6, "z": 7, "terrain": "ash_wastes", "height": 0.2, "cover": 0 },
+      { "x": 7, "z": 7, "terrain": "ash_wastes", "height": 0.2, "cover": 0 }
+    ]
+  },
+  "boss": {
+    "name": "OBELISK OF THE WARP",
+    "hp": 1000,
+    "maxHp": 1000,
+    "x": 3.5,
+    "z": 3.5,
+    "damageRatio": 0.0
+  },
+  "units": {},
+  "log": [
+    "+++ VOX LINK ESTABLISHED: Sector IV Ash Wastes mapped. Awaiting squad deployment. +++"
+  ]
+}
